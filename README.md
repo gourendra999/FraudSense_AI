@@ -49,9 +49,9 @@ Raw account balance histories are excluded to prevent leakage. Instead, the engi
 ## Core Metric Performance
 Evaluated against strict chronological test splits (true production simulation):
 
-- **Recall**: `0.60` → Catches 60% of active fraud attacks.  
-- **Precision**: `0.64` → 64% of alerts are actual fraud, reducing alert fatigue.  
-- **F1-Score**: `0.62` → Balanced performance under extreme imbalance.  
+- **Recall**: `0.45` → Catches 60% of active fraud attacks.  
+- **Precision**: `0.76` → 64% of alerts are actual fraud, reducing alert fatigue.  
+- **F1-Score**: `0.56` → Balanced performance under extreme imbalance.  
 - **Global Accuracy**: `98%` → High stability across the transactional ecosystem. 
 
 ---
